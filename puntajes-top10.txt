@@ -1,0 +1,10 @@
+Jugador|1950
+Jugador|1550
+Jugador|1250
+Jugador|1250
+Jugador|900
+Jugador|750
+Jugador|750
+Jugador|650
+Jugador|650
+Jugador|150
